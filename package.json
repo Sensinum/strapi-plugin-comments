@@ -75,7 +75,7 @@
     "codemirror5": "npm:codemirror@^5.65.11",
     "match-sorter": "^6.3.4",
     "no-profanity": "^1.5.1",
-    "sanitize-html": "2.18.1",
+    "sanitize-html": "2.18.2",
     "zod": "^4.6.6",
     "zustand": "^5.0.0-rc.2"
   },
